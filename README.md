@@ -2,7 +2,6 @@
 
 My contributions as an undergraduate teaching assistant for game development courses at Arizona State University. This includes workshops I created and taught, plus guest speakers I coordinated. I have loved helping other students succeed and spark curiosity with what's possible with a little digging and hard work.
 
-I want to give a very special thanks to Justin Selgrad a 
 
 ## Workshops
 
@@ -63,3 +62,8 @@ Coordinating speakers meant inviting, scheduling, and preparing students with qu
 
 ## Why I teach
 Teaching made me a better developer. Explaining a system clearly means understanding it deeply, and I want to make life easier for the people learning after me.
+
+## Special thanks
+
+Special thanks to [Justin Selgrad](https://search.asu.edu/profile/2076616), the instructor I TA'd for. He has been a mentor and someone I can look up to, and he helps me see what is going on in the industry.
+
