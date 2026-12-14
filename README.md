@@ -65,6 +65,6 @@ Teaching made me a better developer. Explaining a system clearly means understan
 
 ## Special thanks
 
-Special thanks to [Justin Selgrad](https://search.asu.edu/profile/2076616), the instructor I TA'd for. He has been a mentor and someone I can look up to, and he helps me see what is going on in the industry.
+Special thanks to [Justin Selgrad](https://search.asu.edu/profile/2076616), the instructor I TA'd for. He has become a mentor and someone I can look up to, and he helps me see what is going on in the industry.
 
 And special thanks to [Yoshi Kobayashi](https://search.asu.edu/profile/325953) at ASU.
