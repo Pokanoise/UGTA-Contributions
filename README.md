@@ -42,7 +42,7 @@ Video: [Pathfinding Using Motion Planning](https://www.youtube.com/watch?v=B2qyV
 
 ### Basic Optimization in Games
 Unity, C#. In progress, being expanded.
-A game that stutters loses players, even if the idea is great. This workshop introduces practical optimization habits for Unity, focused on the problems student games actually hit. That matters because performance is part of game feel, not just a final polish step. It helped students spot slowdowns early and fix causes instead of guessing.
+A game that stutters loses players, even if the idea is great. This workshop introduces practical optimization habits for Unity, focused on the problems student games actually hit. That matters because poor performance can take you out of an experience. It will students spot slowdowns early and fix causes instead of guessing.
 
 Students learn:
 - Object pooling instead of constant creating and destroying
