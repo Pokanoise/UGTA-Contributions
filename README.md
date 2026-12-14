@@ -25,8 +25,8 @@ Object pooling, time complexity, and memory management for smoother games.
 [Slides](https://docs.google.com/presentation/d/1VxWhWFZsTmlYn9nHblw31BdLg-GvVn71PgLVTOLhQ4w/edit)
 
 ## Guest speakers I coordinated
-- Evan Koutsogiannis, sound and music in game design
-- Tim McMillen, getting a job in the game industry
+- Tim McMillen, former producer at PeopleFun with industry experience as a producer leading teams to completed projects. Spoke on getting a job in the game industry.
+- Evan Koutsogiannis, industry experienced sound designer and musical composer creating scores for games. Spoke on sound and music in game design.
 
 Coordinating speakers meant inviting, scheduling, and preparing students with questions, so they could hear directly from people working in games.
 
