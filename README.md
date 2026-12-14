@@ -53,7 +53,7 @@ Students learn:
 Presentation: [Basic Optimization in Games slides](https://docs.google.com/presentation/d/1VxWhWFZsTmlYn9nHblw31BdLg-GvVn71PgLVTOLhQ4w/edit)
 
 ## Guest speakers I coordinated
-- Tim McMillen, former producer at PeopleFun with industry experience as a producer leading teams to completed projects. Spoke on getting a job in the game industry.
+- Tim McMillen, former producer at PeopleFun with industry experience as a producer leading teams to completed projects. Spoke on getting a job in the game industry. He shared what it means to be a producer and how to make the leap from university to industry. He got together with people, made a game, and published it under a studio name, which let him advertise himself as a producer with an associated indie studio.
 - Evan Koutsogiannis, industry experienced sound designer and musical composer creating scores for games. Spoke on sound and music in game design.
 - Brett of GLB Games, indie developer and video game music composer, solo dev for GLB Games. Gave a talk to both game development classes on how to get your game published and shipped to Steam, with a presentation on what games are popular, how to monetize, and how to make a successful game.
 
